@@ -374,6 +374,9 @@ events:
 - date: '2026-12-04'
   lectures:
   - title: 'Instructor gone: Watch the power management video'
+  quizzes:
+  - title: 'Quiz 14: DMA, Lab 8'
+    points: 15
 - date: '2026-12-05'
   labs:
   - title: Lab 7
