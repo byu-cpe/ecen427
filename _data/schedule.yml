@@ -371,6 +371,7 @@ events:
 - date: '2026-12-02'
   lectures:
   - title: How the Board Boots
+    slides: media/slides/23-boot.pdf
 - date: '2026-12-04'
   lectures:
   - title: 'Instructor gone: Watch the power management video'
