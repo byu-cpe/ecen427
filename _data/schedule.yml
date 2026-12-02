@@ -375,6 +375,12 @@ events:
 - date: '2026-12-04'
   lectures:
   - title: 'Instructor gone: Watch the power management video'
+    slides: media/slides/24-power.pdf
+  - title: Power Management
+    slides: media/slides/24-power.pdf
+  videos:
+  - title: Power management video
+    url: https://youtu.be/DmzLV-oG5Dw
   quizzes:
   - title: 'Quiz 14: DMA, Lab 8'
     points: 15
