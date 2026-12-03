@@ -384,9 +384,10 @@ events:
   quizzes:
   - title: 'Quiz 14: DMA, Lab 8'
     points: 15
+- date: '2026-12-05'
+  quizzes:
   - title: 'Quiz 15: Boot, Power Management'
     points: 17
-- date: '2026-12-05'
   labs:
   - title: Lab 7
     points: 20
