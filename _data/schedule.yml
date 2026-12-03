@@ -342,7 +342,7 @@ events:
     lab: 6
   exams:
   - title: Midterm 2
-    points: 40
+    points: 35
 - date: '2026-11-23'
   lectures:
   - title: LDD3 Ch. 14
@@ -384,6 +384,8 @@ events:
   quizzes:
   - title: 'Quiz 14: DMA, Lab 8'
     points: 15
+  - title: 'Quiz 15: Boot, Power Management'
+    points: 17
 - date: '2026-12-05'
   labs:
   - title: Lab 7
