@@ -388,10 +388,6 @@ events:
   quizzes:
   - title: 'Quiz 15: Boot, Power Management'
     points: 17
-  labs:
-  - title: Lab 7
-    points: 20
-    lab: 7
 - date: '2026-12-07'
   lectures:
   - title: No class - Midterm 3
@@ -406,6 +402,11 @@ events:
   exams:
   - title: Midterm 3
     points: 40
+- date: '2026-12-10'
+  labs:
+  - title: Lab 7
+    points: 20
+    lab: 7
 - date: '2026-12-11'
   holiday: BYU Exam Preparation Day
 - date: '2026-12-12'
